@@ -30,6 +30,10 @@
             <div class="pt-4">
                 <GuideButton></GuideButton>
             </div>
+            <nav class="mt-2 flex flex-wrap justify-center gap-x-3 text-xs">
+                <a class="hover:underline" href="https://www.linkai.work/en/peek" target="_blank" rel="noopener">About Peek</a>
+                <a class="hover:underline" href="https://www.linkai.work/en" target="_blank" rel="noopener">Link AI</a>
+            </nav>
         </div>
         <button class="absolute bottom-2 right-2 icon-button" title="reset" @click="toReset()">
             <div class="i-mdi:head-remove-outline w-5 h-5 bg-stone-500"></div>
