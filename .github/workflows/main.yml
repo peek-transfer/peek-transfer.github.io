@@ -16,8 +16,8 @@ jobs:
         env:
           VITE_GTM_ID: ${{ vars.VITE_GTM_ID }}
         run: |
-          npm install
-          npm run build
+          corepack pnpm@7.33.7 install --frozen-lockfile
+          corepack pnpm@7.33.7 build
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@3.7.1
         with:
